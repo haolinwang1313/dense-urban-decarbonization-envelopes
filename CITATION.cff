@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite the associated article."
+message: "If you use this repository, please cite the associated paper."
 title: "Conditional cost–emission envelopes for decarbonizing dense urban power systems under spatial renewable scarcity and flexibility constraints"
 type: software
 authors:
@@ -18,9 +18,7 @@ authors:
 version: "0.1.0"
 date-released: "2026-07-18"
 license: MIT
-doi: "10.1016/j.apenergy.2026.128401"
-repository-code: "https://github.com/haolinwang1313/Decarbonization-Assessment-of-Dense-Urban/tree/open-source-branch"
-url: "https://github.com/haolinwang1313/Decarbonization-Assessment-of-Dense-Urban/tree/open-source-branch"
+repository-code: "https://github.com/haolinwang1313/dense-urban-decarbonization-envelopes"
 preferred-citation:
   type: article
   title: "Conditional cost–emission envelopes for decarbonizing dense urban power systems under spatial renewable scarcity and flexibility constraints"
@@ -40,5 +38,7 @@ preferred-citation:
   journal: "Applied Energy"
   year: 2026
   month: 11
+  volume: 423
+  pages: "128401"
   doi: "10.1016/j.apenergy.2026.128401"
   url: "https://doi.org/10.1016/j.apenergy.2026.128401"

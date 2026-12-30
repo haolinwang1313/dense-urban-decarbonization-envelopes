@@ -1,23 +1,15 @@
 # Conditional cost–emission envelopes for decarbonizing dense urban power systems under spatial renewable scarcity and flexibility constraints
 
-[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.apenergy.2026.128401-blue.svg)](https://doi.org/10.1016/j.apenergy.2026.128401)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-%3E%3D3.11-3776AB.svg)](https://www.python.org/)
 [![Journal](https://img.shields.io/badge/Journal-Applied%20Energy-2f855a.svg)](https://doi.org/10.1016/j.apenergy.2026.128401)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.apenergy.2026.128401-2b6cb0.svg)](https://doi.org/10.1016/j.apenergy.2026.128401)
+[![License](https://img.shields.io/badge/License-MIT-dd6b20.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-%3E%3D3.11-805ad5.svg)](https://www.python.org/)
 
-This repository accompanies the accepted Applied Energy article **"Conditional cost–emission envelopes for decarbonizing dense urban power systems under spatial renewable scarcity and flexibility constraints"**. It provides the research software, processed Xinwu model inputs, experiment configurations, validation tests, machine-readable result tables, and Supplementary Information used for reproducible analysis.
+This repository accompanies the paper **"Conditional cost–emission envelopes for decarbonizing dense urban power systems under spatial renewable scarcity and flexibility constraints"** (*Applied Energy*, 2026). It contains the research software, processed Xinwu model inputs, experiment configurations, validation tests, machine-readable result tables, and Supplementary Information used for reproducible analysis.
 
 ## Publication
 
-**Conditional cost–emission envelopes for decarbonizing dense urban power systems under spatial renewable scarcity and flexibility constraints**
-
-[*Applied Energy*](https://doi.org/10.1016/j.apenergy.2026.128401)
-
-2026-11 | Journal article
-
-DOI: [10.1016/j.apenergy.2026.128401](https://doi.org/10.1016/j.apenergy.2026.128401)
-
-Authors: Haolin Wang; Zhi Wu; Wei Gu; Pengxiang Liu; Qirun Sun; Wei Wang
+H. Wang, Z. Wu, W. Gu, P. Liu, Q. Sun, and W. Wang, "Conditional cost–emission envelopes for decarbonizing dense urban power systems under spatial renewable scarcity and flexibility constraints," *Applied Energy*, vol. 423, Art. no. 128401, 2026. [https://doi.org/10.1016/j.apenergy.2026.128401](https://doi.org/10.1016/j.apenergy.2026.128401)
 
 ## Supplementary Information
 
@@ -61,7 +53,7 @@ pyproject.toml               Package and dependency metadata
 uv.lock                      Locked Python environment
 ```
 
-## Dependencies and Installation
+## Dependencies & Installation
 
 Python 3.11 or newer and [uv](https://docs.astral.sh/uv/) are required. From the repository root, create the locked environment:
 
@@ -113,13 +105,15 @@ Reported machine-readable tables are stored in `results/summary_public/reported/
 
 ## Citation
 
-If this repository or workflow is useful in your research, please cite:
+If this repository is useful in your research, please cite the paper:
 
 ```bibtex
-@article{Wang2026Conditional,
+@article{wang2026conditional,
   title   = {Conditional cost--emission envelopes for decarbonizing dense urban power systems under spatial renewable scarcity and flexibility constraints},
   author  = {Wang, Haolin and Wu, Zhi and Gu, Wei and Liu, Pengxiang and Sun, Qirun and Wang, Wei},
   journal = {Applied Energy},
+  volume  = {423},
+  pages   = {128401},
   year    = {2026},
   doi     = {10.1016/j.apenergy.2026.128401},
   url     = {https://doi.org/10.1016/j.apenergy.2026.128401}
