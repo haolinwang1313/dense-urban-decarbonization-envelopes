@@ -8,6 +8,7 @@ node_hour_demand.csv,876000,41790918
 nodes.csv,100,17638
 pv_availability_by_hour.csv,876000,37195630
 pv_potential_by_node.csv,100,2939
+pv_potential_by_node_unique.csv,100,2838
 representative_periods.csv,8,223
 storage_parameters.csv,35,1292
 technology_costs.csv,42,1759

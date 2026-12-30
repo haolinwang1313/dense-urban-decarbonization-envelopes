@@ -9,6 +9,7 @@ This document defines the expected schema of the public Xinwu input package.
 | `nodes.csv` | `node_id`, `area`, `land_use` | Planning-node descriptors |
 | `node_hour_demand.csv` | `node_id`, `time`, `demand_mwh` | Hourly node-level electricity demand |
 | `pv_potential_by_node.csv` | `node_id`, `pv_capacity_mw` | Node-level PV technical capacity bound |
+| `pv_potential_by_node_unique.csv` | `node_id`, `pv_capacity_mw` | Alternative PV bound with each building counted once; see `data/DATA_SOURCES.md` |
 | `wind_potential_by_node.csv` | `node_id`, `wind_capacity_mw` | Node-level wind technical capacity bound |
 | `pv_availability_by_hour.csv` | `time`, `node_id`, `pv_availability` | Hourly PV availability factor |
 | `wind_availability_by_hour.csv` | `time`, `node_id`, `wind_availability` | Hourly wind availability factor |

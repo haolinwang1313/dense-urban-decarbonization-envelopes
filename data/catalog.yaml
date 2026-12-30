@@ -91,8 +91,8 @@ datasets:
     source: "Processed Xinwu study input"
     license: MIT
     redistributable: true
-    size: 574
-    sha256: c5e61c0700dbae70fcdb5b9771a5c9ff2b885e52344c2a1509e2a92694856048
+    size: 616
+    sha256: 5ed00f67bd26111b9ef7ca89817b0056e4dc54c4d7ef6d0cbab8ae3f9845c0d7
     description: "Row counts and byte sizes for the processed input package."
     generation_script: null
     notes: "Schema: docs/input_schema.md"
@@ -118,6 +118,18 @@ datasets:
     size: 2939
     sha256: 2c520f66540fe46acb3f7851ce4e69b7cdc0176ab0b4cfc6831ad70e9dd9f9f3
     description: "Node-level PV technical-capacity bounds."
+    generation_script: null
+    notes: "Schema: docs/input_schema.md"
+  - id: data-xinwu-public-pv-potential-by-node-unique-csv
+    name: "pv_potential_by_node_unique.csv"
+    path: data/xinwu_public/pv_potential_by_node_unique.csv
+    role: model-input
+    source: "See data/DATA_SOURCES.md"
+    license: ODbL-1.0
+    redistributable: true
+    size: 2838
+    sha256: 67433e6f07f55910cf614374636d756edba842e5c06196425a468e8b9af5500c
+    description: "Node-level PV technical-capacity bounds with each building counted once."
     generation_script: null
     notes: "Schema: docs/input_schema.md"
   - id: data-xinwu-public-representative-periods-csv
