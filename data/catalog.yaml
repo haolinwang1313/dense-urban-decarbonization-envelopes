@@ -28,8 +28,8 @@ datasets:
     name: "grid_interface_by_node.csv"
     path: data/xinwu_public/grid_interface_by_node.csv
     role: model-input
-    source: "Processed Xinwu study input"
-    license: MIT
+    source: "See data/DATA_SOURCES.md"
+    license: ODbL-1.0
     redistributable: true
     size: 4247
     sha256: 7ebdad0299cd9971fefc015c474760d39ca041d0dc122d65e071c9cf50e8997d
@@ -52,8 +52,8 @@ datasets:
     name: "network_edges_spatial_proxy.csv"
     path: data/xinwu_public/network_edges_spatial_proxy.csv
     role: model-input
-    source: "Processed Xinwu study input"
-    license: MIT
+    source: "See data/DATA_SOURCES.md"
+    license: ODbL-1.0
     redistributable: true
     size: 24359
     sha256: 59310d5d33f1524398834e0dda2ce8dfbfa6f99a7486327b751ac928e2c2a556
@@ -64,8 +64,8 @@ datasets:
     name: "node_hour_demand.csv"
     path: data/xinwu_public/node_hour_demand.csv
     role: model-input
-    source: "Processed Xinwu study input"
-    license: MIT
+    source: "See data/DATA_SOURCES.md"
+    license: ODbL-1.0
     redistributable: true
     size: 41790918
     sha256: f4fe42c2542c0df464a765ba584bffb297b3ce4f2e998b142b4cd26cc2f6cfec
@@ -76,8 +76,8 @@ datasets:
     name: "nodes.csv"
     path: data/xinwu_public/nodes.csv
     role: model-input
-    source: "Processed Xinwu study input"
-    license: MIT
+    source: "See data/DATA_SOURCES.md"
+    license: ODbL-1.0
     redistributable: true
     size: 17638
     sha256: 209195dabf48c2a41eb2e8248059cefa3c69e5524869af63bae2b2143db827a2
@@ -112,8 +112,8 @@ datasets:
     name: "pv_potential_by_node.csv"
     path: data/xinwu_public/pv_potential_by_node.csv
     role: model-input
-    source: "Processed Xinwu study input"
-    license: MIT
+    source: "See data/DATA_SOURCES.md"
+    license: ODbL-1.0
     redistributable: true
     size: 2939
     sha256: 2c520f66540fe46acb3f7851ce4e69b7cdc0176ab0b4cfc6831ad70e9dd9f9f3
@@ -184,8 +184,8 @@ datasets:
     name: "wind_availability_by_hour.csv"
     path: data/xinwu_public/wind_availability_by_hour.csv
     role: model-input
-    source: "Processed Xinwu study input"
-    license: MIT
+    source: "See data/DATA_SOURCES.md"
+    license: "Not stated by the source; see data/DATA_SOURCES.md"
     redistributable: true
     size: 43632632
     sha256: 06e12c6350c55eeb93db20abf155c545c9469408d527003b9ca50f30cc59b500
@@ -196,8 +196,8 @@ datasets:
     name: "wind_potential_by_node.csv"
     path: data/xinwu_public/wind_potential_by_node.csv
     role: model-input
-    source: "Processed Xinwu study input"
-    license: MIT
+    source: "See data/DATA_SOURCES.md"
+    license: ODbL-1.0
     redistributable: true
     size: 2943
     sha256: acde5f1d68158750a0e1f8226879703780d2fada112c15d2b566fb0ad4df5285

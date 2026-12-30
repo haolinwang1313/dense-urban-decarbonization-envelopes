@@ -122,4 +122,4 @@ If this repository is useful in your research, please cite the paper:
 
 ## License
 
-All content in this repository, including the Supplementary Information, code, documentation, processed data, and result tables, is available under the [MIT License](LICENSE).
+The code, documentation, Supplementary Information, technology and scenario inputs, and result tables are available under the [MIT License](LICENSE). The planning-node tables are available under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors, and the wind series comes from published measurements. [Data sources and licenses](data/DATA_SOURCES.md) lists the source and license of each table.

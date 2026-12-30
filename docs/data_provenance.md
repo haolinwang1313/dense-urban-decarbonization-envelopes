@@ -21,9 +21,9 @@ This release includes processed Xinwu case inputs prepared for the urban power-s
 
 - `configs/datasets/xinwu_public.yaml` maps logical model inputs to file paths.
 - `data/xinwu_public/public_input_manifest.csv` records row counts and byte sizes.
-- `data/catalog.yaml` records release roles, SHA-256 checksums, and MIT licensing.
+- `data/catalog.yaml` records release roles, SHA-256 checksums, and licenses.
 - `docs/input_schema.md` defines required fields and modelling meanings.
 
 ## License
 
-The processed inputs are available under the repository-wide MIT License.
+The planning-node tables and the wind series keep the licenses of their sources, listed in `data/DATA_SOURCES.md`. The other processed inputs are available under the MIT License.
