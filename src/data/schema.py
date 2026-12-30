@@ -17,7 +17,7 @@ class ProjectPaths:
 
     @classmethod
     def discover(cls) -> "ProjectPaths":
-        root = Path(__file__).resolve().parents[3]
+        root = Path(__file__).resolve().parents[2]
         return cls(
             root=root,
             workflow=root / "workflow",
